@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { box-sizing: border-box; }
+body { font-family: 'Inter', system-ui, sans-serif; background: #f8f9fa; color: #111; margin: 0; }
+
+.progress-track { height: 6px; background: #e5e7eb; border-radius: 3px; overflow: hidden; }
+.progress-fill { height: 100%; background: linear-gradient(90deg,#1D9E75,#5DCAA5); border-radius: 3px; transition: width 0.5s ease; }
+
+.card-wrap { perspective: 800px; }
+.card-inner { transition: transform 0.4s cubic-bezier(.4,0,.2,1); transform-style: preserve-3d; position: relative; width: 100%; }
+.card-inner.flipped { transform: rotateY(180deg); }
+.card-face { backface-visibility: hidden; position: absolute; inset: 0; border-radius: 16px; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 2rem 1.5rem; }
+.card-front { background: #fff; border: 1px solid #e5e7eb; }
+.card-back { background: #f0fdf8; border: 1px solid #5DCAA5; transform: rotateY(180deg); }
+
+.rating-btn { border-radius: 10px; padding: 10px 8px; font-size: 13px; font-weight: 500; border: 1px solid; cursor: pointer; transition: all 0.15s; text-align: center; }
+.rating-btn:hover { transform: translateY(-2px); }
+.rating-btn.again { background:#fef2f2; border-color:#fca5a5; color:#991b1b; }
+.rating-btn.hard  { background:#fffbeb; border-color:#fbbf24; color:#92400e; }
+.rating-btn.good  { background:#eff6ff; border-color:#93c5fd; color:#1e40af; }
+.rating-btn.easy  { background:#f0fdf4; border-color:#6ee7b7; color:#065f46; }
+
+.opt-btn { width:100%; text-align:left; padding:12px 16px; border-radius:10px; border:1px solid #e5e7eb; background:#fff; cursor:pointer; font-size:14px; transition:all 0.15s; color:#111; }
+.opt-btn:hover:not(:disabled) { border-color:#1D9E75; background:#f0fdf8; }
+.opt-btn.correct { background:#f0fdf4!important; border-color:#22c55e!important; color:#14532d!important; }
+.opt-btn.wrong   { background:#fef2f2!important; border-color:#ef4444!important; color:#7f1d1d!important; }
+
+@keyframes fadeIn { from{opacity:0;transform:translateY(6px)} to{opacity:1;transform:translateY(0)} }
+.fade-in { animation: fadeIn 0.2s ease; }
