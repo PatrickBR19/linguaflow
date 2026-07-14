@@ -95,7 +95,7 @@ export default function Home() {
         {/* Header */}
         <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 20 }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-            <span style={{ fontSize: 24 }}>🌐</span>
+            <img src="/favicon.svg" width={32} height={32} alt="LinguaFlow" />
             <span style={{ fontSize: 18, fontWeight: 700 }}>LinguaFlow</span>
           </div>
 

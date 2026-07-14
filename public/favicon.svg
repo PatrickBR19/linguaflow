@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <circle cx="100" cy="100" r="100" fill="#1D9E75"/>
+  <ellipse cx="100" cy="100" rx="100" ry="34" fill="none" stroke="#ffffff" stroke-width="1.8" opacity="0.35"/>
+  <ellipse cx="100" cy="100" rx="100" ry="68" fill="none" stroke="#ffffff" stroke-width="1.8" opacity="0.35"/>
+  <ellipse cx="100" cy="100" rx="46" ry="100" fill="none" stroke="#ffffff" stroke-width="1.8" opacity="0.35"/>
+  <line x1="0" y1="100" x2="200" y2="100" stroke="#ffffff" stroke-width="1.8" opacity="0.35"/>
+  <circle cx="100" cy="100" r="99" fill="none" stroke="#ffffff" stroke-width="1.8" opacity="0.35"/>
+  <clipPath id="c"><circle cx="100" cy="100" r="98"/></clipPath>
+  <g clip-path="url(#c)">
+    <rect x="108" y="60" width="64" height="46" rx="9" fill="#ffffff" opacity="0.97"/>
+    <rect x="108" y="78" width="40" height="7" rx="3.5" fill="#1D9E75" opacity="0.65"/>
+    <rect x="108" y="65" width="58" height="7" rx="3.5" fill="#1D9E75" opacity="0.45"/>
+    <polygon points="116,106 108,122 136,106" fill="#ffffff" opacity="0.97"/>
+  </g>
+</svg>

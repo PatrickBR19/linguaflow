@@ -81,7 +81,7 @@ export default function AuthModal({ onSuccess }: Props) {
       <div style={{ width: '100%', maxWidth: 400 }}>
         {/* Logo */}
         <div style={{ textAlign: 'center', marginBottom: 32 }}>
-          <div style={{ fontSize: 48, marginBottom: 8 }}>🌐</div>
+          <img src="/favicon.svg" width={64} height={64} alt="LinguaFlow" style={{ marginBottom: 8 }} />
           <div style={{ fontSize: 24, fontWeight: 700, color: '#111' }}>LinguaFlow</div>
           <div style={{ fontSize: 14, color: '#6b7280', marginTop: 4 }}>Aprenda idiomas com inteligência</div>
         </div>

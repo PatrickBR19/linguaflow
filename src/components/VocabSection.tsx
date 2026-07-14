@@ -8,7 +8,7 @@ interface Props { lang: Lang }
 
 const MODES: { id: StudyMode; emoji: string; name: string; desc: string }[] = [
   { id: 'words',     emoji: '📝', name: 'Palavras',  desc: 'As mais importantes do idioma' },
-  { id: 'phrases',   emoji: '💬', name: 'Frases',    desc: '500 frases do dia a dia' },
+  { id: 'phrases',   emoji: '💬', name: 'Frases',    desc: 'Frases do dia a dia' },
   { id: 'difficult', emoji: '🔥', name: 'Difíceis',  desc: 'Palavras com dificuldade' },
   { id: 'review',    emoji: '🔁', name: 'Revisão',   desc: 'Reforçar o aprendizado' },
 ]
