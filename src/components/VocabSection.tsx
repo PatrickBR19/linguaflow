@@ -134,16 +134,12 @@ export default function VocabSection({ lang }: Props) {
         <div className={`card-inner${revealed ? ' flipped' : ''}`} style={{ minHeight: 240 }}>
           <div className="card-face card-front" onClick={!revealed ? () => setRevealed(true) : undefined}
             style={{ cursor: revealed ? 'default' : 'pointer' }}>
-            <div style={{ fontSize: 11, color: '#9ca3af', background: '#f3f4f6', padding: '3px 10px', borderRadius: 20, marginBottom: 16 }}>{card.category}</div>
             <div style={{ fontSize: 34, fontWeight: 600, textAlign: 'center', marginBottom: 6, lineHeight: 1.2 }}>{card.word}</div>
-            {card.phonetic && <div style={{ fontSize: 14, color: '#6b7280', fontStyle: 'italic', marginBottom: 4 }}>{card.phonetic}</div>}
             <div style={{ fontSize: 12, color: '#9ca3af', marginTop: 16 }}>Clique para revelar</div>
           </div>
           <div className="card-face card-back">
-            <div style={{ fontSize: 11, color: '#0F6E56', background: '#d1fae5', padding: '3px 10px', borderRadius: 20, marginBottom: 16 }}>{card.category}</div>
             <div style={{ fontSize: 30, fontWeight: 600, marginBottom: 8, textAlign: 'center', lineHeight: 1.2 }}>{card.word}</div>
             <div style={{ fontSize: 20, color: '#1D9E75', fontWeight: 500, marginBottom: 12 }}>{card.translation}</div>
-            {card.phonetic && <div style={{ fontSize: 13, color: '#6b7280', fontStyle: 'italic', marginBottom: 8 }}>{card.phonetic}</div>}
             {card.example && (
               <div style={{ fontSize: 13, color: '#374151', fontStyle: 'italic', textAlign: 'center', maxWidth: 300 }}>
                 "{card.example}"

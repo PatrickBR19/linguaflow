@@ -2,8 +2,8 @@ export type Lang = 'espanhol' | 'inglês' | 'francês' | 'italiano' | 'mandarim'
 export type StudyMode = 'words' | 'phrases' | 'difficult' | 'review'
 
 export interface Card {
-  word: string; phonetic: string; translation: string
-  example: string; example_pt: string; category: string
+  word: string; translation: string
+  example: string; example_pt: string
 }
 export interface CardSRS {
   ease: number; interval: number; reps: number; nextReview: number; difficult: boolean
