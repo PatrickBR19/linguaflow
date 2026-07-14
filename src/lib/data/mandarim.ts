@@ -1,6 +1,8 @@
 import type { Card } from '../types'
 export const mandarimWords: Card[] = [
-{word:'你好',phonetic:'nǐ hǎo',translation:'olá',example:'你好，你叫什么名字？',example_pt:'Olá, qual é o seu nome?',category:'saudação'},
+{word:'你好',translation:'olá',example:'你好，你叫什么名字？',example_pt:'Olá, qual é o seu nome?'},
+
+/*
 {word:'再见',phonetic:'zàijiàn',translation:'adeus / até logo',example:'再见，明天见！',example_pt:'Tchau, até amanhã!',category:'saudação'},
 {word:'谢谢',phonetic:'xièxiè',translation:'obrigado',example:'非常感谢你！',example_pt:'Muito obrigado!',category:'polidez'},
 {word:'对不起',phonetic:'duìbuqǐ',translation:'desculpe / me desculpe',example:'对不起，我迟到了。',example_pt:'Desculpe, me atrasei.',category:'polidez'},
@@ -166,10 +168,12 @@ export const mandarimWords: Card[] = [
 {word:'因为',phonetic:'yīnwèi',translation:'porque',example:'因为下雨，我不去。',example_pt:'Porque está chovendo, não vou.',category:'conector'},
 {word:'所以',phonetic:'suǒyǐ',translation:'então / portanto',example:'所以我留在家。',example_pt:'Então fico em casa.',category:'conector'},
 {word:'如果',phonetic:'rúguǒ',translation:'se (condição)',example:'如果你来，告诉我。',example_pt:'Se você vier, me avise.',category:'conector'},
+*/
 ]
 
 export const mandarimPhrases: Card[] = [
-  {word:'你叫什么名字？',phonetic:'nǐ jiào shénme míngzi',translation:'Qual é o seu nome?',example:'你好！你叫什么名字？',example_pt:'Olá! Qual é o seu nome?',category:'apresentação'},
+  {word:'你叫什么名字？',translation:'Qual é o seu nome?',example:'你好！你叫什么名字？',example_pt:'Olá! Qual é o seu nome?'},
+  /*
   {word:'我叫...',phonetic:'wǒ jiào...',translation:'Meu nome é...',example:'我叫小明。',example_pt:'Meu nome é Xiao Ming.',category:'apresentação'},
   {word:'你是哪国人？',phonetic:'nǐ shì nǎ guó rén',translation:'De qual país você é?',example:'你是哪国人？我是巴西人。',example_pt:'De qual país você é? Sou brasileiro.',category:'apresentação'},
   {word:'我不会说中文',phonetic:'wǒ bú huì shuō zhōngwén',translation:'Não sei falar chinês',example:'对不起，我不会说中文。',example_pt:'Desculpe, não sei falar chinês.',category:'comunicação'},
@@ -189,4 +193,5 @@ export const mandarimPhrases: Card[] = [
   {word:'我想预订一个房间',phonetic:'wǒ xiǎng yùdìng yīgè fángjiān',translation:'Gostaria de reservar um quarto',example:'我想预订一个房间，住两晚。',example_pt:'Gostaria de reservar um quarto por duas noites.',category:'hotel'},
   {word:'火车几点出发？',phonetic:'huǒchē jǐ diǎn chūfā',translation:'A que horas sai o trem?',example:'去北京的火车几点出发？',example_pt:'A que horas sai o trem para Pequim?',category:'transporte'},
   {word:'我对...过敏',phonetic:'wǒ duì... guòmǐn',translation:'Sou alérgico a...',example:'我对花生过敏。',example_pt:'Sou alérgico a amendoim.',category:'saúde'},
+  */
 ]

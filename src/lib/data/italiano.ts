@@ -1,6 +1,8 @@
 import type { Card } from '../types'
 export const italienoWords: Card[] = [
-{word:'essere',phonetic:'/ˈɛssere/',translation:'ser / estar',example:'Sono italiano.',example_pt:'Sou italiano.',category:'verbo'},
+
+{word:'essere',translation:'ser / estar',example:'Sono italiano.',example_pt:'Sou italiano.'},
+/*
 {word:'avere',phonetic:'/aˈvɛre/',translation:'ter',example:'Ho fame.',example_pt:'Tenho fome.',category:'verbo'},
 {word:'fare',phonetic:'/ˈfare/',translation:'fazer',example:'Cosa fai?',example_pt:'O que você faz?',category:'verbo'},
 {word:'andare',phonetic:'/anˈdare/',translation:'ir',example:'Vado al lavoro.',example_pt:'Vou ao trabalho.',category:'verbo'},
@@ -237,10 +239,13 @@ export const italienoWords: Card[] = [
 {word:'per favore',phonetic:'/per faˈvore/',translation:'por favor',example:'Un caffè, per favore.',example_pt:'Um café, por favor.',category:'polidez'},
 {word:'scusa',phonetic:'/ˈskuza/',translation:'desculpe (informal)',example:'Scusa, sei in ritardo.',example_pt:'Desculpe, você está atrasado.',category:'polidez'},
 {word:'mi dispiace',phonetic:'/mi disˈpjatʃe/',translation:'sinto muito / me desculpe',example:'Mi dispiace molto.',example_pt:'Sinto muito.',category:'polidez'},
+*/
 ]
 
+
 export const italianoPhrases: Card[] = [
-  {word:'Come stai?',phonetic:'/ˈkome ˈstai/',translation:'Como você está? (informal)',example:'Ciao! Come stai?',example_pt:'Oi! Como você está?',category:'saudação'},
+  {word:'Come stai?',translation:'Como você está? (informal)',example:'Ciao! Come stai?',example_pt:'Oi! Como você está?'},
+/*
   {word:'Sto bene, grazie',phonetic:'/sto ˈbɛne ˈɡrattsjɛ/',translation:'Estou bem, obrigado',example:'Sto bene, grazie. E tu?',example_pt:'Estou bem, obrigado. E você?',category:'saudação'},
   {word:'Piacere di conoscerti',phonetic:'/pjaˈtʃere di koˈnoʃʃerti/',translation:'Prazer em te conhecer',example:'Piacere di conoscerti!',example_pt:'Prazer em te conhecer!',category:'saudação'},
   {word:'Non capisco',phonetic:'/non kaˈpisko/',translation:'Não entendo',example:'Scusa, non capisco.',example_pt:'Desculpe, não entendo.',category:'comunicação'},
@@ -260,4 +265,5 @@ export const italianoPhrases: Card[] = [
   {word:'Sono allergico a...',phonetic:'/ˈsono alˈlɛrdʒiko a/',translation:'Sou alérgico a...',example:'Sono allergico alle noci.',example_pt:'Sou alérgico a nozes.',category:'saúde'},
   {word:'Mi fa male qui',phonetic:'/mi fa ˈmale ˈkwi/',translation:'Estou com dor aqui',example:'Dottore, mi fa male qui.',example_pt:'Doutor, estou com dor aqui.',category:'saúde'},
   {word:'Posso pagare con carta?',phonetic:'/ˈposso paˈɡare kon ˈkarta/',translation:'Posso pagar com cartão?',example:'Posso pagare con carta di credito?',example_pt:'Posso pagar com cartão de crédito?',category:'pagamento'},
+  */
 ]
